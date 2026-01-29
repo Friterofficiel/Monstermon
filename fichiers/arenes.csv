@@ -1,0 +1,456 @@
+id,name,visitor-max
+1,Stade Municipal de Paris,4850
+2,Arena Royale de Lyon,4730
+3,Colisée Moderne de Marseille,4950
+4,Dôme Sportif de Lille,4200
+5,Forum Central de Bordeaux,4650
+6,Centre de Compétition de Toulouse,4500
+7,Arène du Soleil de Nice,3900
+8,Grand Palais de Strasbourg,4100
+9,Stade des Étoiles de Rennes,4300
+10,Arène Maritime de Nantes,4250
+11,Complexe Sportif de Montpellier,4800
+12,Arène Centrale de Reims,3800
+13,Dôme Olympique de Saint-Étienne,4400
+14,Stade Républicain de Dijon,3500
+15,Grande Arène de Grenoble,4150
+16,Forum Atlantique de Brest,3750
+17,Stade Méditerranéen de Toulon,4350
+18,Arène du Nord de Dunkerque,3600
+19,Complexe du Rhône d'Annecy,3950
+20,Stade International d'Angers,4050
+21,Arena Victoire de Tours,3850
+22,Stade des Champions de Clermont-Ferrand,4200
+23,Forum des Pyrénées de Pau,3700
+24,Arène Alpine de Chambéry,3450
+25,Centre Sportif de Besançon,3650
+26,Grande Arène de Limoges,3900
+27,Stade des Alpes de Gap,3250
+28,Arène Côte d'Azur de Cannes,4050
+29,Stade Maritime de La Rochelle,3800
+30,Arène Centrale d'Orléans,3700
+31,Forum Sportif de Caen,3850
+32,Stade Universitaire de Poitiers,3600
+33,Arène Gauloise d'Avignon,3950
+34,Complexe Sportif de Perpignan,3700
+35,Stade des Lumières de Metz,4000
+36,Arène du Sud de Montauban,3550
+37,Stade Océanique de Biarritz,3900
+38,Arène du Centre de Valence,3450
+39,Forum des Sports de Troyes,3650
+40,Stade Royal de Versailles,4100
+41,Grande Arène de Nîmes,4250
+42,Stade des Oliviers d'Aix-en-Provence,3850
+43,Arène du Littoral de Calais,3500
+44,Complexe Sportif de Mulhouse,3750
+45,Stade des Vignes de Beaune,3400
+46,Arène Fluviale de Rouen,3950
+47,Forum Historique de Carcassonne,3650
+48,Stade Médiéval de Provins,3250
+49,Arène des Volcans du Puy-de-Dôme,3850
+50,Centre de Compétition de Colmar,3550
+51,Stade des Ducs de Nancy,3900
+52,Grande Arène d'Angoulême,3450
+53,Arène des Landes de Mont-de-Marsan,3650
+54,Stade des Corsaires de Saint-Malo,3750
+55,Forum Sportif d'Amiens,3850
+56,Arène Picarde de Beauvais,3350
+57,Stade des Comtes de Blois,3450
+58,Arène Royale de Fontainebleau,3650
+59,Stade des Princes de Châteauroux,3400
+60,Arena Centrale de Bourges,3700
+61,Stade du Soleil de Fréjus,3550
+62,Arène Maritime de Sète,3400
+63,Forum des Sports de Nevers,3300
+64,Stade Historique de Chartres,3600
+65,Arène Ducale d'Amboise,3250
+66,Complexe Sportif de Cherbourg,3650
+67,Stade des Corsaires de Vannes,3550
+68,Arène du Nord de Valenciennes,3800
+69,Stade des Ducs d'Alençon,3200
+70,Forum Celtique de Quimper,3400
+71,Stade Maritime de Lorient,3750
+72,Arène Bretonne de Saint-Brieuc,3350
+73,Stade des Marins de Concarneau,3150
+74,Arène du Centre de Moulins,3050
+75,Grande Arène de Vichy,3550
+76,Stade Thermal d'Évian,3450
+77,Arène Alpine de Chamonix,3250
+78,Forum des Montagnes de Megève,2850
+79,Stade des Neiges de Courchevel,2950
+80,Arène du Jura de Lons-le-Saunier,3350
+81,Stade des Vosges d'Épinal,3650
+82,Arène Lorraine de Metz,3950
+83,Stade des Ducs de Bar-le-Duc,3150
+84,Forum Champêtre de Chaumont,3250
+85,Stade Royal de Compiègne,3650
+86,Arène Picarde de Soissons,3300
+87,Stade du Nord d'Arras,3650
+88,Arène Flamande de Béthune,3450
+89,Forum Maritime de Boulogne-sur-Mer,3550
+90,Stade des Falaises de Dieppe,3200
+91,Arène Normande du Havre,3950
+92,Stade des Vikings d'Évreux,3350
+93,Arena du Mont Saint-Michel,3150
+94,Stade Breton de Morlaix,3250
+95,Arène Celtique de Carhaix,3050
+96,Forum Atlantique des Sables-d'Olonne,3450
+97,Stade des Corsaires de Pornic,3150
+98,Arène Océanique de Noirmoutier,2950
+99,Stade des Vignes de Cognac,3350
+100,Forum Gascon d'Auch,3100
+101,Stade des Landes de Dax,3550
+102,Arène Basque de Biarritz,3750
+103,Stade Pyrénéen de Tarbes,3450
+104,Arène Occitane d'Albi,3650
+105,Stade Cathare de Foix,3150
+106,Forum Méditerranéen de Béziers,3750
+107,Stade des Oliviers de Narbonne,3550
+108,Arène Romaine d'Orange,3450
+109,Stade Provençal de Salon-de-Provence,3350
+110,Arène Camarguaise d'Arles,3650
+111,Forum des Alpilles de Saint-Rémy,3150
+112,Stade Marseillais d'Aubagne,3850
+113,Arène Azuréenne d'Antibes,3750
+114,Stade du Soleil de Hyères,3550
+115,Forum Côtier de Menton,3250
+116,Stade des Parfums de Grasse,3350
+117,Arène Maritime de Villefranche-sur-Mer,3150
+118,Stade Alpin de Briançon,3050
+119,Forum des Montagnes de Barcelonnette,2800
+120,Stade Dauphinois de Vienne,3350
+121,Arène Savoyarde d'Albertville,3450
+122,Stade Alpin de Saint-Jean-de-Maurienne,3050
+123,Arène du Léman de Thonon,3550
+124,Forum des Lacs d'Annecy,3750
+125,Stade du Mont-Blanc de Sallanches,3150
+126,Arène des Alpes de Bonneville,3250
+127,Stade Jurassien de Pontarlier,3350
+128,Arène du Doubs de Montbéliard,3650
+129,Forum Franc-Comtois de Vesoul,3150
+130,Stade des Vignobles de Beaune,3450
+131,Arène Bourguignonne d'Auxerre,3750
+132,Stade des Ducs de Nevers,3350
+133,Arène Centrale de Chalon-sur-Saône,3650
+134,Forum du Morvan d'Autun,3050
+135,Stade des Princes de Joigny,3150
+136,Arène Royale de Sens,3350
+137,Stade Champenois de Troyes,3850
+138,Forum des Vignes d'Épernay,3250
+139,Stade Royal de Sedan,3350
+140,Arène des Ardennes de Charleville-Mézières,3550
+141,Stade Lorrain de Verdun,3250
+142,Arène Ducale de Commercy,3050
+143,Forum de la Meuse de Saint-Mihiel,2950
+144,Stade des Vosges de Saint-Dié,3350
+145,Arène Montagnarde de Gérardmer,3150
+146,Stade Alsacien de Sélestat,3550
+147,Arène Rhénane de Haguenau,3350
+148,Forum Impérial de Saverne,3150
+149,Stade des Vignobles de Ribeauvillé,3050
+150,Arène Centrale de Molsheim,3250
+151,Forum du Rhin de Kehl,3350
+152,Stade des Princes de Mulhouse,3950
+153,Arène Frontalière de Saint-Louis,3250
+154,Stade des Montagnes de Guebwiller,3150
+155,Arène des Vosges de Munster,2950
+156,Forum des Vallées de Thann,3150
+157,Stade Rhénan de Cernay,3250
+158,Arène du Sundgau d'Altkirch,3050
+159,Stade des Forêts de Masevaux,2850
+160,Arène des Sources de Soultzmatt,2950
+161,Forum de la Bruche de Schirmeck,3050
+162,Stade Vosgien de Sainte-Marie-aux-Mines,2850
+163,Arène des Cerfs de Val-d'Ajol,2950
+164,Stade des Lacs de Gérardmer,3150
+165,Arène des Monts de Remiremont,3250
+166,Forum des Vallées de Luxeuil-les-Bains,3150
+167,Stade des Sources de Plombières-les-Bains,2950
+168,Arène des Ducs de Mirecourt,3050
+169,Stade des Princes de Châtel-sur-Moselle,2850
+170,Arène Centrale de Vittel,3350
+171,Forum Thermal de Contrexéville,3150
+172,Stade des Vosges de Charmes,2950
+173,Arène Ducale de Neufchâteau,3050
+174,Stade Lorrain de Toul,3350
+175,Forum des Sources de Bourbonne-les-Bains,2950
+176,Stade des Princes de Langres,3150
+177,Arène des Ducs de Chaumont,3350
+178,Stade Royal de Joinville,2950
+179,Forum Champêtre de Wassy,2850
+180,Stade des Comtes de Saint-Dizier,3450
+181,Arène des Princes de Vitry-le-François,3250
+182,Forum des Vignes de Châlons-en-Champagne,3550
+183,Stade Champenois de Sainte-Menehould,2950
+184,Arène des Ardennes de Vouziers,3050
+185,Stade Forestier de Rethel,3150
+186,Forum des Princes de Sézanne,3050
+187,Stade des Vignobles de Vertus,2950
+188,Arène Royale de Dormans,2850
+189,Stade des Ducs de Château-Thierry,3150
+190,Forum Picard de Soissons,3350
+191,Stade des Princes de Crépy-en-Valois,3050
+192,Arène Royale de Senlis,3250
+193,Stade des Comtes de Clermont,3350
+194,Forum des Princes de Beauvais,3650
+195,Stade Picard de Chantilly,3350
+196,Arène des Ducs de Noyon,3050
+197,Stade Royal de Compiègne,3550
+198,Forum des Princes de Saint-Quentin,3450
+199,Stade des Comtes de Laon,3250
+200,Arène Picarde de Vervins,2950
+201,Stade des Ardennes de Hirson,3050
+202,Forum des Princes de Guise,2950
+203,Stade des Comtes de Cambrai,3550
+204,Arène du Nord de Douai,3750
+205,Forum des Princes de Valenciennes,3650
+206,Stade des Comtes de Maubeuge,3350
+207,Arène Frontalière d'Avesnes-sur-Helpe,3050
+208,Stade des Mineurs de Lens,3950
+209,Forum Artésien d'Arras,3650
+210,Stade du Nord de Béthune,3550
+211,Arène des Princes de Saint-Omer,3350
+212,Stade Maritime de Calais,3650
+213,Forum des Falaises de Boulogne-sur-Mer,3550
+214,Stade des Corsaires de Dunkerque,3750
+215,Arène des Dunes de Gravelines,3250
+216,Stade Flamand d'Hazebrouck,3350
+217,Forum des Flandres de Bailleul,3150
+218,Stade des Princes de Bergues,2950
+219,Arène du Nord de Cassel,2850
+220,Stade des Collines d'Aire-sur-la-Lys,3050
+221,Forum des Princes de Lillers,3150
+222,Stade des Mineurs de Bruay-la-Buissière,3350
+223,Arène Artésienne d'Auchel,3050
+224,Stade des Princes d'Hesdin,2950
+225,Forum des Vallées de Montreuil,3150
+226,Stade Maritime du Touquet,3450
+227,Arène des Falaises d'Étaples,3150
+228,Stade des Dunes de Berck,3250
+229,Forum Picard d'Abbeville,3350
+230,Stade Maritime de Saint-Valery-sur-Somme,3050
+231,Arène de la Baie du Crotoy,2950
+232,Stade des Princes de Rue,2850
+233,Forum Picard de Doullens,3050
+234,Stade des Comtes d'Albert,3150
+235,Arène des Princes de Péronne,3250
+236,Stade de la Somme de Ham,3050
+237,Forum des Princes de Roye,2950
+238,Stade Picard de Montdidier,3150
+239,Arène des Comtes de Clermont,3250
+240,Stade des Princes de Creil,3550
+241,Forum Royal de Chantilly,3450
+242,Stade des Comtes de Beauvais,3650
+243,Arène Normande de Gisors,3150
+244,Stade des Princes des Andelys,3050
+245,Forum des Falaises de Vernon,3350
+246,Stade Normand d'Évreux,3650
+247,Arène des Princes de Bernay,3250
+248,Stade des Comtes de Pont-Audemer,3350
+249,Forum Maritime de Honfleur,3450
+250,Stade Normand de Lisieux,3550
+251,Arène des Princes de Falaise,3150
+252,Stade des Ducs de Vire,3250
+253,Forum Normand de Saint-Lô,3450
+254,Stade des Princes de Coutances,3150
+255,Arène Maritime de Granville,3350
+256,Stade des Falaises d'Avranches,3250
+257,Forum du Mont de Pontorson,3050
+258,Stade Breton de Fougères,3350
+259,Arène des Princes de Vitré,3250
+260,Stade Ducal de Châteaubriant,3150
+261,Forum Breton de Redon,3250
+262,Stade des Princes d'Ancenis,3150
+263,Arène Océanique de Pornic,3350
+264,Stade Maritime de Saint-Nazaire,3750
+265,Forum Atlantique de La Baule,3650
+266,Stade des Marais de Guérande,3250
+267,Arène des Princes de Savenay,3050
+268,Stade Breton de Vannes,3650
+269,Forum des Princes d'Auray,3250
+270,Stade Maritime de Quiberon,3150
+271,Arène du Golfe de Port-Louis,3050
+272,Stade des Princes de Lorient,3650
+273,Forum Maritime de Concarneau,3350
+274,Stade Breton de Quimper,3550
+275,Arène Océanique de Douarnenez,3150
+276,Stade des Falaises d'Audierne,2950
+277,Forum des Princes de Pont-l'Abbé,3050
+278,Stade Maritime de Fouesnant,3150
+279,Arène Bretonne de Châteaulin,3050
+280,Stade des Monts de Carhaix,3150
+281,Forum des Princes de Morlaix,3350
+282,Stade Maritime de Roscoff,3050
+283,Arène des Falaises de Saint-Pol-de-Léon,3150
+284,Stade Breton de Landivisiau,3250
+285,Forum des Princes de Lesneven,3050
+286,Stade Maritime de Ploudalmézeau,2950
+287,Arène des Falaises de Saint-Renan,3050
+288,Stade Océanique de Brest,3850
+289,Forum des Princes de Crozon,3150
+290,Stade Breton de Châteauneuf-du-Faou,3050
+291,Arène des Princes de Gourin,2950
+292,Stade des Montagnes du Faouët,2850
+293,Forum Breton de Pontivy,3250
+294,Stade des Princes de Loudéac,3150
+295,Arène Bretonne de Rostrenen,2950
+296,Stade des Princes de Guingamp,3450
+297,Forum des Falaises de Paimpol,3150
+298,Stade Maritime de Lannion,3350
+299,Arène Bretonne de Perros-Guirec,3250
+300,Stade des Falaises de Tréguier,3050
+301,Forum des Princes de Lamballe,3150
+302,Stade Breton de Saint-Brieuc,3550
+303,Arène des Falaises d'Erquy,3050
+304,Stade Maritime de Saint-Cast-le-Guildo,3150
+305,Forum des Princes de Dinan,3350
+306,Stade Breton de Combourg,3050
+307,Arène des Princes de Dol-de-Bretagne,3150
+308,Stade Médiéval de Saint-Malo,3550
+309,Forum Maritime de Dinard,3450
+310,Stade des Princes de Saint-Méloir-des-Ondes,3050
+311,Arène Bretonne de Cancale,3150
+312,Stade des Falaises de Saint-Lunaire,3050
+313,Forum Atlantique de Saint-Brévin-les-Pins,3250
+314,Stade Maritime des Sables-d'Olonne,3550
+315,Arène Océanique de Saint-Gilles-Croix-de-Vie,3250
+316,Stade Vendéen de Challans,3350
+317,Forum des Princes de Luçon,3050
+318,Stade Maritime de Jard-sur-Mer,2950
+319,Arène Océanique de La Tranche-sur-Mer,3150
+320,Stade Atlantique de La Rochelle,3750
+321,Forum Maritime de Châtelaillon-Plage,3250
+322,Stade des Falaises de Fouras,3050
+323,Arène des Princes de Rochefort,3450
+324,Stade Maritime de Marennes,3150
+325,Forum Océanique de Royan,3550
+326,Stade Atlantique de Saint-Georges-de-Didonne,3250
+327,Arène des Falaises de Meschers-sur-Gironde,3050
+328,Stade Maritime de Mortagne-sur-Gironde,2950
+329,Forum des Princes de Jonzac,3150
+330,Stade des Vignes de Cognac,3450
+331,Arène Royale de Jarnac,3050
+332,Stade des Princes de Ruffec,2950
+333,Forum Charentais d'Angoulême,3650
+334,Stade des Comtes de La Rochefoucauld,3050
+335,Arène des Princes de Confolens,3150
+336,Stade des Montagnes de Chabanais,2950
+337,Forum des Princes de Chasseneuil-sur-Bonnieure,3050
+338,Stade Limousin de Bellac,3150
+339,Arène des Princes de Le Dorat,2950
+340,Stade des Monts de La Souterraine,3150
+341,Forum des Princes de Bourganeuf,2950
+342,Stade Creusois d'Aubusson,3050
+343,Arène des Montagnes de Felletin,2850
+344,Stade des Princes de Guéret,3250
+345,Forum Limousin de Boussac,2950
+346,Stade des Monts d'Évaux-les-Bains,3050
+347,Arène des Princes de Chambon-sur-Voueize,2850
+348,Stade Auvergnat d'Auzances,2950
+349,Forum des Montagnes de Crocq,2850
+350,Stade des Princes de Pontaumur,2850
+351,Arène des Volcans de Pontgibaud,3050
+352,Stade des Monts de Rochefort-Montagne,2950
+353,Forum Auvergnat de Bourg-Lastic,2850
+354,Stade des Princes de Tauves,2750
+355,Arène des Montagnes de La Tour-d'Auvergne,2650
+356,Stade des Volcans d'Issoire,3350
+357,Forum des Princes de Besse-et-Saint-Anastaise,2950
+358,Stade des Monts de La Bourboule,3150
+359,Arène Thermale du Mont-Dore,3250
+360,Stade des Volcans de Murol,2950
+361,Forum des Princes de Saint-Nectaire,3050
+362,Stade Auvergnat de Champeix,2950
+363,Arène des Princes de Brassac-les-Mines,3050
+364,Stade des Monts d'Ardes-sur-Couze,2850
+365,Forum des Volcans de Saint-Germain-Lembron,2950
+366,Stade des Princes de Jumeaux,2850
+367,Arène Auvergnate de Sauxillanges,2950
+368,Stade des Monts de Cunlhat,2850
+369,Forum des Princes d'Ambert,3150
+370,Stade des Montagnes d'Arlanc,2950
+371,Arène des Princes de Viverols,2750
+372,Stade Forézien de Saint-Anthème,2850
+373,Forum des Monts de Craponne-sur-Arzon,3050
+374,Stade des Princes de La Chaise-Dieu,2950
+375,Arène des Montagnes de Paulhaguet,2850
+376,Stade des Princes de Langeac,3050
+377,Forum des Gorges de Saugues,2850
+378,Stade des Monts de Cayres,2750
+379,Arène des Princes du Monastier-sur-Gazeille,2850
+380,Stade Vellave du Puy-en-Velay,3550
+381,Forum des Montagnes de Vorey,2950
+382,Stade des Princes de Retournac,3050
+383,Arène des Monts d'Yssingeaux,3150
+384,Stade Vellave de Monistrol-sur-Loire,3250
+385,Forum des Princes de Sainte-Sigolène,3050
+386,Stade des Monts de Saint-Didier-en-Velay,3150
+387,Arène Forézienne de Firminy,3450
+388,Stade des Princes du Chambon-Feugerolles,3350
+389,Forum Stéphanois de Saint-Étienne,3850
+390,Stade des Monts de Saint-Chamond,3550
+391,Arène des Princes de Rive-de-Gier,3350
+392,Stade Forézien de Saint-Galmier,3150
+393,Forum des Monts de Montbrison,3350
+394,Stade des Princes de Boën-sur-Lignon,3050
+395,Arène Forézienne de Noirétable,2950
+396,Stade des Monts de Thiers,3350
+397,Forum des Princes de Courpière,3050
+398,Stade Auvergnat de Lezoux,3150
+399,Arène des Princes de Billom,3050
+400,Stade des Volcans de Vic-le-Comte,3150
+401,Forum des Princes de Pont-du-Château,3250
+402,Stade Auvergnat de Lempdes,3150
+403,Arène des Volcans de Clermont-Ferrand,3950
+404,Stade des Princes de Chamalières,3450
+405,Forum des Volcans de Royat,3250
+406,Stade Thermal de La Bourboule,3350
+407,Arène des Monts de Saint-Ours,2850
+408,Stade des Princes de Pontaumur,2950
+409,Forum des Combrailles de Saint-Gervais-d'Auvergne,3050
+410,Stade des Princes de Pionsat,2850
+411,Arène des Monts de Montaigut,2950
+412,Stade Bourbonnais de Commentry,3250
+413,Forum des Princes de Néris-les-Bains,3150
+414,Stade Thermal de Bourbon-l'Archambault,3050
+415,Arène des Princes de Cosne-d'Allier,2950
+416,Stade Bourbonnais de Cérilly,2850
+417,Forum des Princes d'Ainay-le-Château,2850
+418,Stade des Forêts de Hérisson,2750
+419,Arène des Princes de Montluçon,3650
+420,Stade Bourbonnais de Huriel,2950
+421,Forum des Princes de Montmarault,3050
+422,Stade des Monts de Gannat,3150
+423,Arène Bourbonnaise d'Ébreuil,2950
+424,Stade des Princes de Saint-Pourçain-sur-Sioule,3250
+425,Forum des Vignes de Chantelle,2950
+426,Stade Bourbonnais de Lapalisse,3150
+427,Arène des Princes de Vichy,3650
+428,Stade Thermal de Cusset,3350
+429,Forum des Princes de Varennes-sur-Allier,3050
+430,Stade Bourbonnais de Dompierre-sur-Besbre,3150
+431,Arène des Princes de Moulins,3550
+432,Stade des Comtes de Bourbon-Lancy,3150
+433,Forum Thermal de Digoin,3250
+434,Stade des Princes de Paray-le-Monial,3350
+435,Arène Bourguignonne de Charolles,3150
+436,Stade des Comtes de La Clayette,3050
+437,Forum des Princes de Marcigny,2950
+438,Stade Bourguignon de Chauffailles,3050
+439,Arène des Monts du Beaujolais,3150
+440,Stade des Vignes de Beaujeu,3050
+441,Forum des Princes de Belleville,3250
+442,Stade Beaujolais de Villefranche-sur-Saône,3750
+443,Arène des Princes de Trévoux,3250
+444,Stade des Dombes de Châtillon-sur-Chalaronne,3150
+445,Forum des Princes de Bourg-en-Bresse,3650
+446,Stade Bressan de Montrevel-en-Bresse,3050
+447,Arène des Princes de Pont-de-Vaux,3150
+448,Stade des Monts de Nantua,3250
+449,Forum Jurassien d'Oyonnax,3450
+450,Stade des Montagnes de Bellegarde-sur-Valserine,3250
+451,Arène des Princes de Gex,3350
+452,Stade Lémanien de Divonne-les-Bains,3450
+453,Forum des Princes de Ferney-Voltaire,3350
+454,Stade des Monts de Saint-Julien-en-Genevois,3450
+455,Arène Savoyarde d'Annemasse,3650

@@ -1,0 +1,501 @@
+id,name,type,damage,health
+1,Clé de l’Atlantide,Eau,12,64
+2,Parchemin Ancien,Terre,15,20
+3,Brassards Solaires,Air,32,77
+4,Plastron du Volcan,Eau,12,144
+5,Grelot du Tonnerre,Air,17,113
+6,Faux du Crépuscule,Air,66,9
+7,Lance Magmatique,Air,32,9
+8,Brassards Solaires,Eau,40,52
+9,Arc des Bourrasques,Feu,73,30
+10,Sceptre de l’Oasis,Eau,66,3
+11,Faux du Crépuscule,Terre,86,21
+12,Parchemin Ancien,Air,43,23
+13,Faux du Crépuscule,Air,37,24
+14,Lance Magmatique,Terre,61,23
+15,Écu du Gardien,Air,17,149
+16,Bouclier Rocheux,Eau,13,109
+17,Cuirasse de Pierre,Air,18,74
+18,Parchemin Ancien,Air,49,49
+19,Hache des Titans,Air,94,25
+20,Brassards Solaires,Air,25,88
+21,Corde des Vents,Air,30,27
+22,Gants Électrifiés,Feu,48,13
+23,Faux du Crépuscule,Feu,38,3
+24,Couteau de Brume,Terre,49,54
+25,Bouclier Rocheux,Feu,6,183
+26,Arc des Bourrasques,Feu,62,21
+27,Sceptre de l’Oasis,Terre,92,6
+28,Bouclier Rocheux,Air,10,50
+29,Talisman du Cyclone,Air,18,165
+30,Talisman du Cyclone,Eau,18,52
+31,Lame Ardente,Air,66,1
+32,Gants Runique,Feu,80,13
+33,Broche Aquatique,Feu,19,181
+34,Broche Aquatique,Terre,6,198
+35,Orbe de Glace,Eau,77,11
+36,Couteau de Brume,Air,11,25
+37,Plastron du Volcan,Air,14,135
+38,Armure Océanique,Feu,7,53
+39,Faux du Crépuscule,Air,53,6
+40,Sceptre de l’Oasis,Air,57,5
+41,Parchemin Ancien,Air,49,21
+42,Cape de Brume,Air,33,79
+43,Épée des Marées,Eau,85,27
+44,Corde des Vents,Terre,15,69
+45,Épée des Marées,Terre,71,30
+46,Épée des Marées,Terre,46,14
+47,Bouclier Rocheux,Terre,5,191
+48,Hache des Titans,Feu,51,15
+49,Cape de Brume,Air,29,44
+50,Masque du Feu Sacré,Air,23,26
+51,Écu du Gardien,Terre,19,51
+52,Heaume des Profondeurs,Terre,20,128
+53,Cuirasse de Pierre,Terre,12,171
+54,Boucle d’Ondine,Air,32,29
+55,Talisman du Cyclone,Feu,19,61
+56,Grelot du Tonnerre,Eau,7,97
+57,Boucle d’Ondine,Terre,35,15
+58,Marteau Tellurique,Terre,28,77
+59,Masque du Feu Sacré,Eau,24,86
+60,Boucle d’Ondine,Air,36,22
+61,Collier de Lave,Eau,17,142
+62,Dague de l’Ouragan,Feu,83,23
+63,Couteau de Brume,Feu,36,80
+64,Casque du Vent,Feu,9,56
+65,Masque du Feu Sacré,Air,38,29
+66,Anneau des Tempêtes,Terre,6,128
+67,Bouclier Rocheux,Air,10,84
+68,Brassards Solaires,Feu,32,40
+69,Lance de la Cascade,Terre,32,6
+70,Amulette du Phoenix,Air,42,99
+71,Gants Runique,Eau,65,3
+72,Casque du Vent,Eau,5,170
+73,Bouclier Rocheux,Eau,6,136
+74,Éventail Mystique,Air,27,27
+75,Gants Runique,Feu,71,29
+76,Hache des Titans,Terre,48,17
+77,Clé de l’Atlantide,Air,14,76
+78,Lance de la Cascade,Eau,83,28
+79,Bouclier Rocheux,Feu,18,68
+80,Arc des Bourrasques,Eau,47,4
+81,Arc des Bourrasques,Terre,59,1
+82,Lame Ardente,Feu,39,8
+83,Lance de la Cascade,Eau,75,11
+84,Corde des Vents,Eau,16,29
+85,Hache des Titans,Eau,74,26
+86,Parchemin Ancien,Terre,16,53
+87,Bâton du Sage,Eau,51,9
+88,Arc des Bourrasques,Feu,55,2
+89,Parchemin Ancien,Air,21,33
+90,Griffe du Dragon,Eau,31,10
+91,Hache des Titans,Terre,61,28
+92,Écu du Gardien,Air,13,155
+93,Marteau Tellurique,Feu,30,43
+94,Cape de Brume,Air,26,68
+95,Boucle d’Ondine,Feu,33,76
+96,Dague de l’Ouragan,Terre,84,9
+97,Arc des Bourrasques,Air,42,29
+98,Griffe du Dragon,Feu,72,16
+99,Cuirasse de Pierre,Terre,8,155
+100,Talisman du Cyclone,Feu,15,87
+101,Masque du Feu Sacré,Feu,47,11
+102,Épée des Marées,Terre,60,29
+103,Arc des Bourrasques,Air,56,5
+104,Marteau Tellurique,Feu,50,29
+105,Arc des Bourrasques,Terre,44,30
+106,Jambières du Tonnerre,Air,8,70
+107,Bâton du Sage,Feu,38,22
+108,Corde des Vents,Eau,35,75
+109,Masque du Feu Sacré,Eau,44,96
+110,Marteau Tellurique,Terre,26,19
+111,Clé de l’Atlantide,Air,31,74
+112,Couteau de Brume,Feu,14,61
+113,Jambières du Tonnerre,Air,16,65
+114,Lame Ardente,Air,56,21
+115,Armure Océanique,Terre,10,146
+116,Lame Ardente,Terre,59,21
+117,Talisman du Cyclone,Terre,13,114
+118,Amulette du Phoenix,Air,41,48
+119,Plastron du Volcan,Air,15,52
+120,Plastron du Volcan,Terre,18,166
+121,Amulette du Phoenix,Eau,38,39
+122,Anneau des Tempêtes,Terre,6,53
+123,Gantelet de Flammes,Eau,48,24
+124,Parchemin Ancien,Air,11,75
+125,Cape de Brume,Eau,40,51
+126,Gantelet de Flammes,Air,39,71
+127,Gants Runique,Feu,57,27
+128,Collier de Lave,Feu,5,191
+129,Arc des Bourrasques,Terre,64,23
+130,Gants Runique,Air,73,24
+131,Gantelet de Flammes,Feu,36,10
+132,Sceptre de l’Oasis,Feu,93,11
+133,Faux du Crépuscule,Eau,52,18
+134,Arc des Bourrasques,Eau,73,14
+135,Gants Électrifiés,Eau,71,12
+136,Orbe de Glace,Eau,42,21
+137,Gants Électrifiés,Terre,53,23
+138,Collier de Lave,Air,7,181
+139,Talisman du Cyclone,Terre,11,83
+140,Casque du Vent,Terre,15,68
+141,Grelot du Tonnerre,Feu,16,129
+142,Griffe du Dragon,Terre,43,24
+143,Anneau des Tempêtes,Terre,15,61
+144,Cuirasse de Pierre,Terre,16,153
+145,Cape de Brume,Terre,26,80
+146,Masque du Feu Sacré,Terre,44,79
+147,Jambières du Tonnerre,Feu,16,97
+148,Épée des Marées,Terre,47,13
+149,Lance de la Cascade,Terre,37,19
+150,Dague de l’Ouragan,Air,32,6
+151,Heaume des Profondeurs,Air,16,143
+152,Parchemin Ancien,Terre,38,54
+153,Plastron du Volcan,Feu,13,195
+154,Bâton du Sage,Eau,82,2
+155,Lance de la Cascade,Eau,52,11
+156,Masque du Feu Sacré,Eau,38,64
+157,Dague de l’Ouragan,Terre,51,19
+158,Écu du Gardien,Terre,7,83
+159,Lance de la Cascade,Air,46,9
+160,Collier de Lave,Terre,16,126
+161,Épée des Marées,Feu,45,18
+162,Jambières du Tonnerre,Eau,20,135
+163,Hache des Titans,Feu,30,15
+164,Lance Magmatique,Terre,76,10
+165,Gants Runique,Feu,33,27
+166,Orbe de Glace,Terre,93,8
+167,Heaume des Profondeurs,Terre,6,144
+168,Cuirasse de Pierre,Feu,10,112
+169,Broche Aquatique,Air,11,67
+170,Bottes de Sable,Terre,12,97
+171,Brassards Solaires,Feu,25,47
+172,Orbe de Glace,Air,78,3
+173,Hache des Titans,Feu,98,22
+174,Armure Océanique,Terre,11,189
+175,Sceptre de l’Oasis,Eau,77,14
+176,Dague de l’Ouragan,Air,66,21
+177,Lame Ardente,Air,52,5
+178,Lame Ardente,Terre,77,5
+179,Faux du Crépuscule,Feu,36,30
+180,Gantelet de Flammes,Terre,27,40
+181,Parchemin Ancien,Terre,13,67
+182,Gants Électrifiés,Air,68,29
+183,Lance Magmatique,Feu,44,19
+184,Cape de Brume,Air,33,68
+185,Boucle d’Ondine,Air,18,77
+186,Orbe de Glace,Feu,65,27
+187,Broche Aquatique,Eau,9,195
+188,Grelot du Tonnerre,Eau,17,95
+189,Lame Ardente,Air,38,29
+190,Brassards Solaires,Terre,33,78
+191,Grelot du Tonnerre,Feu,11,167
+192,Dague de l’Ouragan,Air,81,3
+193,Masque du Feu Sacré,Feu,15,29
+194,Anneau des Tempêtes,Feu,20,76
+195,Arc des Bourrasques,Eau,47,17
+196,Lame Ardente,Eau,73,14
+197,Lame Ardente,Terre,33,6
+198,Brassards Solaires,Eau,46,87
+199,Éventail Mystique,Feu,34,97
+200,Gants Runique,Eau,86,26
+201,Boucle d’Ondine,Terre,44,37
+202,Masque du Feu Sacré,Air,13,40
+203,Lance Magmatique,Feu,82,3
+204,Clé de l’Atlantide,Air,30,58
+205,Corde des Vents,Feu,13,27
+206,Bouclier Rocheux,Eau,5,198
+207,Jambières du Tonnerre,Feu,17,141
+208,Écu du Gardien,Eau,6,76
+209,Gantelet de Flammes,Air,43,35
+210,Corde des Vents,Air,48,85
+211,Grelot du Tonnerre,Eau,6,88
+212,Dague de l’Ouragan,Terre,35,30
+213,Bâton du Sage,Air,48,18
+214,Gants Runique,Air,38,6
+215,Parchemin Ancien,Air,23,16
+216,Gants Runique,Eau,53,26
+217,Cape de Brume,Eau,23,12
+218,Parchemin Ancien,Terre,35,33
+219,Armure Océanique,Air,13,102
+220,Masque du Feu Sacré,Air,44,39
+221,Hache des Titans,Air,64,9
+222,Orbe de Glace,Terre,71,3
+223,Amulette du Phoenix,Air,18,93
+224,Grelot du Tonnerre,Eau,10,148
+225,Écu du Gardien,Feu,12,123
+226,Masque du Feu Sacré,Air,13,94
+227,Éventail Mystique,Air,10,82
+228,Clé de l’Atlantide,Air,15,50
+229,Gants Runique,Eau,84,5
+230,Faux du Crépuscule,Air,53,22
+231,Lance de la Cascade,Feu,71,7
+232,Cuirasse de Pierre,Eau,20,110
+233,Parchemin Ancien,Terre,42,16
+234,Bottes de Sable,Feu,41,14
+235,Faux du Crépuscule,Terre,82,10
+236,Gantelet de Flammes,Terre,23,60
+237,Talisman du Cyclone,Eau,19,191
+238,Parchemin Ancien,Air,35,22
+239,Arc des Bourrasques,Terre,63,29
+240,Lance Magmatique,Feu,33,8
+241,Dague de l’Ouragan,Feu,35,14
+242,Éventail Mystique,Air,44,94
+243,Lance Magmatique,Feu,66,22
+244,Bouclier Rocheux,Eau,13,147
+245,Sceptre de l’Oasis,Terre,93,14
+246,Gants Électrifiés,Terre,50,14
+247,Bouclier Rocheux,Terre,5,74
+248,Cape de Brume,Eau,38,11
+249,Grelot du Tonnerre,Terre,16,130
+250,Écu du Gardien,Feu,11,194
+251,Anneau des Tempêtes,Eau,13,150
+252,Collier de Lave,Feu,6,55
+253,Lance Magmatique,Terre,70,30
+254,Gantelet de Flammes,Eau,16,44
+255,Boucle d’Ondine,Air,31,15
+256,Armure Océanique,Eau,20,141
+257,Clé de l’Atlantide,Terre,12,76
+258,Anneau des Tempêtes,Terre,5,77
+259,Gants Runique,Eau,42,7
+260,Corde des Vents,Eau,11,80
+261,Masque du Feu Sacré,Air,13,76
+262,Marteau Tellurique,Terre,45,48
+263,Casque du Vent,Terre,10,122
+264,Broche Aquatique,Air,7,174
+265,Brassards Solaires,Eau,41,17
+266,Éventail Mystique,Feu,13,64
+267,Collier de Lave,Feu,5,151
+268,Marteau Tellurique,Feu,27,44
+269,Épée des Marées,Air,70,18
+270,Grelot du Tonnerre,Terre,20,132
+271,Grelot du Tonnerre,Air,7,97
+272,Gants Électrifiés,Terre,40,30
+273,Brassards Solaires,Air,42,54
+274,Cuirasse de Pierre,Terre,13,55
+275,Gants Électrifiés,Eau,61,18
+276,Gants Électrifiés,Air,87,19
+277,Jambières du Tonnerre,Feu,19,190
+278,Bâton du Sage,Terre,87,4
+279,Boucle d’Ondine,Feu,40,93
+280,Bâton du Sage,Eau,33,12
+281,Griffe du Dragon,Feu,75,9
+282,Brassards Solaires,Feu,45,33
+283,Gantelet de Flammes,Feu,24,21
+284,Lame Ardente,Air,55,8
+285,Corde des Vents,Eau,45,95
+286,Heaume des Profondeurs,Terre,19,57
+287,Clé de l’Atlantide,Air,32,95
+288,Orbe de Glace,Feu,72,12
+289,Grelot du Tonnerre,Eau,15,143
+290,Gants Runique,Terre,98,19
+291,Dague de l’Ouragan,Feu,43,1
+292,Corde des Vents,Eau,48,48
+293,Clé de l’Atlantide,Air,34,97
+294,Plastron du Volcan,Terre,8,148
+295,Heaume des Profondeurs,Feu,17,76
+296,Lame Ardente,Eau,76,11
+297,Faux du Crépuscule,Air,62,18
+298,Marteau Tellurique,Terre,21,76
+299,Gantelet de Flammes,Air,49,25
+300,Broche Aquatique,Air,17,98
+301,Épée des Marées,Eau,52,28
+302,Gants Runique,Feu,69,23
+303,Collier de Lave,Eau,18,147
+304,Parchemin Ancien,Terre,14,25
+305,Plastron du Volcan,Air,8,81
+306,Plastron du Volcan,Terre,5,179
+307,Masque du Feu Sacré,Air,19,24
+308,Hache des Titans,Eau,97,2
+309,Lance de la Cascade,Terre,45,10
+310,Cape de Brume,Air,21,22
+311,Casque du Vent,Feu,13,74
+312,Parchemin Ancien,Feu,11,24
+313,Anneau des Tempêtes,Terre,16,127
+314,Heaume des Profondeurs,Air,8,119
+315,Collier de Lave,Eau,10,88
+316,Bottes de Sable,Feu,29,44
+317,Marteau Tellurique,Feu,25,61
+318,Dague de l’Ouragan,Feu,48,19
+319,Grelot du Tonnerre,Air,19,194
+320,Heaume des Profondeurs,Terre,14,154
+321,Talisman du Cyclone,Feu,18,57
+322,Épée des Marées,Feu,78,15
+323,Broche Aquatique,Feu,14,51
+324,Lance Magmatique,Eau,90,9
+325,Cape de Brume,Air,27,58
+326,Grelot du Tonnerre,Feu,9,87
+327,Couteau de Brume,Air,36,42
+328,Lame Ardente,Air,100,27
+329,Couteau de Brume,Air,44,74
+330,Jambières du Tonnerre,Air,15,170
+331,Heaume des Profondeurs,Terre,14,170
+332,Lance Magmatique,Air,80,6
+333,Hache des Titans,Air,69,27
+334,Gants Runique,Eau,94,10
+335,Lame Ardente,Eau,88,12
+336,Bouclier Rocheux,Feu,17,112
+337,Arc des Bourrasques,Terre,44,15
+338,Orbe de Glace,Air,93,16
+339,Collier de Lave,Eau,12,103
+340,Grelot du Tonnerre,Eau,8,97
+341,Corde des Vents,Air,39,57
+342,Parchemin Ancien,Air,47,67
+343,Lance de la Cascade,Terre,85,7
+344,Couteau de Brume,Air,15,89
+345,Cape de Brume,Terre,42,52
+346,Griffe du Dragon,Air,94,15
+347,Dague de l’Ouragan,Eau,72,30
+348,Éventail Mystique,Feu,32,12
+349,Gantelet de Flammes,Eau,40,28
+350,Amulette du Phoenix,Eau,32,54
+351,Masque du Feu Sacré,Terre,11,24
+352,Clé de l’Atlantide,Terre,39,61
+353,Anneau des Tempêtes,Air,8,152
+354,Gantelet de Flammes,Terre,25,53
+355,Sceptre de l’Oasis,Air,81,5
+356,Marteau Tellurique,Feu,41,16
+357,Parchemin Ancien,Eau,36,82
+358,Talisman du Cyclone,Air,15,108
+359,Orbe de Glace,Feu,61,30
+360,Parchemin Ancien,Feu,40,91
+361,Épée des Marées,Eau,100,20
+362,Lance de la Cascade,Eau,55,4
+363,Lance Magmatique,Eau,97,15
+364,Arc des Bourrasques,Air,30,10
+365,Collier de Lave,Terre,19,84
+366,Heaume des Profondeurs,Feu,12,154
+367,Masque du Feu Sacré,Eau,30,18
+368,Bâton du Sage,Terre,46,10
+369,Bouclier Rocheux,Feu,12,179
+370,Parchemin Ancien,Eau,31,77
+371,Collier de Lave,Eau,14,121
+372,Cape de Brume,Feu,45,44
+373,Écu du Gardien,Terre,5,197
+374,Masque du Feu Sacré,Air,20,82
+375,Collier de Lave,Feu,15,53
+376,Anneau des Tempêtes,Air,17,115
+377,Écu du Gardien,Eau,14,107
+378,Sceptre de l’Oasis,Eau,51,17
+379,Bottes de Sable,Air,15,78
+380,Sceptre de l’Oasis,Terre,63,19
+381,Arc des Bourrasques,Eau,65,10
+382,Heaume des Profondeurs,Air,8,145
+383,Orbe de Glace,Air,95,30
+384,Plastron du Volcan,Air,11,185
+385,Corde des Vents,Eau,20,70
+386,Bâton du Sage,Feu,45,10
+387,Lame Ardente,Feu,69,29
+388,Talisman du Cyclone,Terre,5,142
+389,Éventail Mystique,Feu,19,12
+390,Faux du Crépuscule,Eau,44,4
+391,Armure Océanique,Air,6,198
+392,Cuirasse de Pierre,Feu,15,83
+393,Griffe du Dragon,Eau,87,2
+394,Masque du Feu Sacré,Terre,36,25
+395,Heaume des Profondeurs,Air,16,198
+396,Parchemin Ancien,Eau,11,76
+397,Éventail Mystique,Terre,27,72
+398,Lame Ardente,Eau,32,12
+399,Bouclier Rocheux,Air,11,156
+400,Broche Aquatique,Eau,18,193
+401,Gants Électrifiés,Eau,92,4
+402,Marteau Tellurique,Air,50,83
+403,Talisman du Cyclone,Eau,6,95
+404,Casque du Vent,Feu,7,62
+405,Talisman du Cyclone,Terre,10,70
+406,Armure Océanique,Eau,6,64
+407,Armure Océanique,Terre,16,149
+408,Couteau de Brume,Terre,11,43
+409,Écu du Gardien,Feu,11,118
+410,Éventail Mystique,Air,39,64
+411,Armure Océanique,Terre,20,177
+412,Cuirasse de Pierre,Feu,17,115
+413,Dague de l’Ouragan,Air,43,21
+414,Broche Aquatique,Air,20,152
+415,Broche Aquatique,Air,16,126
+416,Amulette du Phoenix,Eau,20,12
+417,Sceptre de l’Oasis,Feu,95,27
+418,Griffe du Dragon,Air,88,1
+419,Sceptre de l’Oasis,Feu,39,8
+420,Marteau Tellurique,Feu,30,54
+421,Sceptre de l’Oasis,Terre,81,6
+422,Dague de l’Ouragan,Air,30,16
+423,Marteau Tellurique,Terre,15,65
+424,Écu du Gardien,Air,19,135
+425,Gants Runique,Air,46,6
+426,Cape de Brume,Terre,25,25
+427,Corde des Vents,Air,45,75
+428,Anneau des Tempêtes,Terre,6,142
+429,Parchemin Ancien,Terre,11,25
+430,Épée des Marées,Air,71,21
+431,Clé de l’Atlantide,Feu,20,65
+432,Bâton du Sage,Eau,76,11
+433,Casque du Vent,Eau,19,191
+434,Gants Runique,Eau,62,23
+435,Gants Électrifiés,Feu,85,0
+436,Parchemin Ancien,Terre,11,32
+437,Hache des Titans,Feu,44,10
+438,Casque du Vent,Terre,5,53
+439,Gants Électrifiés,Feu,61,26
+440,Bâton du Sage,Feu,60,9
+441,Écu du Gardien,Feu,18,123
+442,Sceptre de l’Oasis,Eau,48,21
+443,Lance de la Cascade,Feu,68,20
+444,Sceptre de l’Oasis,Feu,60,21
+445,Talisman du Cyclone,Feu,15,148
+446,Heaume des Profondeurs,Eau,16,169
+447,Bâton du Sage,Feu,73,10
+448,Faux du Crépuscule,Terre,61,20
+449,Gants Runique,Air,34,24
+450,Orbe de Glace,Terre,45,7
+451,Lance Magmatique,Feu,85,4
+452,Gantelet de Flammes,Feu,10,98
+453,Gants Électrifiés,Air,69,4
+454,Brassards Solaires,Terre,38,35
+455,Anneau des Tempêtes,Terre,17,187
+456,Collier de Lave,Eau,7,187
+457,Griffe du Dragon,Eau,90,1
+458,Cuirasse de Pierre,Terre,11,177
+459,Éventail Mystique,Eau,41,75
+460,Orbe de Glace,Air,73,10
+461,Griffe du Dragon,Eau,44,22
+462,Orbe de Glace,Eau,67,8
+463,Corde des Vents,Eau,31,39
+464,Marteau Tellurique,Eau,35,31
+465,Collier de Lave,Air,12,57
+466,Talisman du Cyclone,Feu,13,185
+467,Écu du Gardien,Eau,20,126
+468,Bouclier Rocheux,Terre,8,82
+469,Griffe du Dragon,Terre,57,17
+470,Lance de la Cascade,Air,45,18
+471,Couteau de Brume,Eau,18,22
+472,Collier de Lave,Feu,13,155
+473,Bottes de Sable,Air,21,63
+474,Faux du Crépuscule,Eau,60,9
+475,Heaume des Profondeurs,Eau,14,170
+476,Parchemin Ancien,Air,29,62
+477,Boucle d’Ondine,Terre,11,29
+478,Lame Ardente,Feu,100,23
+479,Boucle d’Ondine,Air,19,72
+480,Grelot du Tonnerre,Terre,13,54
+481,Gants Électrifiés,Feu,100,7
+482,Plastron du Volcan,Terre,17,50
+483,Faux du Crépuscule,Feu,54,5
+484,Gants Runique,Eau,96,22
+485,Épée des Marées,Air,92,14
+486,Masque du Feu Sacré,Air,28,31
+487,Armure Océanique,Eau,8,91
+488,Lance Magmatique,Eau,60,8
+489,Masque du Feu Sacré,Air,43,95
+490,Arc des Bourrasques,Eau,87,25
+491,Couteau de Brume,Feu,29,68
+492,Marteau Tellurique,Eau,14,42
+493,Faux du Crépuscule,Air,75,6
+494,Grelot du Tonnerre,Air,13,173
+495,Brassards Solaires,Eau,32,13
+496,Casque du Vent,Eau,19,170
+497,Casque du Vent,Terre,9,56
+498,Faux du Crépuscule,Feu,56,1
+499,Lance de la Cascade,Terre,41,27
+500,Boucle d’Ondine,Terre,14,22
