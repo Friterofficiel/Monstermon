@@ -6,7 +6,6 @@
 - **Clés techniques** : identifiants numériques (`id_*`) pour les entités principales.
 - **Noms** : en base, on utilisera plutôt du `snake_case`. Dans ce document, on garde une notation claire, proche du métier.
 - **Professeur** : un dresseur devient professeur lorsque son niveau atteint 100. Un dresseur peut choisir (ou non) un professeur, et ne peut en avoir **qu’un seul**.
-- **Niveaux (incohérence du sujet)** : le texte mentionne “niveau 1 à 10” pour les monsters, mais donne aussi un exemple “niveau 22”. On conserve donc `niveau` comme entier, et la contrainte exacte sera fixée lors de l’implémentation (ou en se basant sur la consigne officielle la plus récente).
 - **Combats** :
   - Il peut y avoir des combats *liés à un événement d’arène*.
   - Il peut aussi y avoir des combats “libres” **hors événement**.
@@ -220,7 +219,7 @@
 | `localisation` | Influence stock/prix/réassort. |
 | `delai_reapprovisionnement` | Délai (heures/jours) entre réassorts. |
 
-### 15bis) Entité : Objet (item)
+### 16) Entité : Objet (item)
 
 **Justification** : le sujet précise que les magasins vendent des **objets** (en plus des équipements et monsters) et que certaines quêtes peuvent donner des **objets d’évolution**.
 
@@ -232,7 +231,7 @@
 | `description` | Documentation de l’effet. |
 | `est_objet_evolution` | Distingue les objets utilisés pour déclencher/autoriser une évolution. |
 
-### 15ter) Entité : Inventaire dresseur (dresseur ↔ objet)
+### 17) Entité : Inventaire dresseur (dresseur ↔ objet)
 
 **Justification** : un dresseur peut posséder des objets (gagnés via missions ou achetés).
 
@@ -242,7 +241,7 @@
 | `id_objet` | Objet possédé. |
 | `quantite` | Quantité détenue. |
 
-### 16) Entité : Équipement
+### 18) Entité : Équipement
 
 **Justification** : objet équipable apportant des bonus (PV/dégâts), avec restrictions par espèce/type.
 
@@ -255,7 +254,7 @@
 | `rarete` | Commun/rare/légendaire (sujet évoque rareté). |
 | `id_arene` | **Contrainte** : équipement unique à une arène (donc rattaché à une seule). |
 
-### 17) Entité : Type d’équipement
+### 19) Entité : Type d’équipement
 
 **Justification** : permet de gérer les “restrictions et préférences” des espèces sans lister chaque équipement un par un (plus stable).
 
@@ -264,7 +263,7 @@
 | `id_type_equipement` | Identifiant unique. |
 | `nom` | Ex: “Armure”, “Griffe”, “Amulette”… |
 
-### 18) Entité : Compatibilité espèce ↔ type d’équipement
+### 20) Entité : Compatibilité espèce ↔ type d’équipement
 
 **Justification** : formalise ce qu’une espèce peut équiper (règles de compatibilité).
 
@@ -273,7 +272,7 @@
 | `id_espece` | Espèce concernée. |
 | `id_type_equipement` | Type d’équipement autorisé. |
 
-### 19) Entité : Équipement porté (monster ↔ équipement)
+### 21) Entité : Équipement porté (monster ↔ équipement)
 
 **Justification** : savoir quel monster porte quel équipement et à quel moment.
 
@@ -284,7 +283,7 @@
 | `date_equipement` | Historisation (quand équipé). |
 | `date_desequipement` (nullable) | Historisation (quand retiré). |
 
-### 20) Entité : Vente / transaction
+### 22) Entité : Vente / transaction
 
 **Justification** : un monster peut être obtenu par achat, et le jeu gère des achats/ventes (magasin ↔ dresseur). La vente doit être tracée.
 
@@ -297,7 +296,7 @@
 | `date_vente` | Audit. |
 | `montant_total` | Total payé/reçu. |
 
-### 21) Entité : Ligne de vente
+### 23) Entité : Ligne de vente
 
 **Justification** : une vente peut contenir plusieurs éléments (équipement(s), monster(s)).
 
@@ -312,7 +311,7 @@
 | `quantite` | Quantité (monsters souvent 1). |
 | `prix_unitaire` | Pour calcul du total. |
 
-### 22) Entité : Stock magasin
+### 24) Entité : Stock magasin
 
 **Justification** : stock limité, variant selon localisation/rareté/réapprovisionnement.
 
@@ -326,7 +325,7 @@
 | `quantite_disponible` | Limitation de stock. |
 | `date_dernier_reassort` | Suivi du réassort. |
 
-## Dépendances fonctionnelles (DF) — préparation normalisation
+## Dépendances fonctionnelles (DF) - préparation normalisation
 
 Les DF ci-dessous sont exprimées dans une logique “future relation (MLD)” : une **clé** doit déterminer les autres attributs.
 
@@ -465,3 +464,5 @@ Les DF ci-dessous sont exprimées dans une logique “future relation (MLD)” :
 - **1NF** : attributs atomiques (pas de listes dans une colonne; ex. équipements portés ⇒ table d’association).
 - **2NF** : sur les tables à clé composée, aucun attribut non-clé ne dépend d’une partie de la clé (ex. `LigneVente` dépend de `(id_vente, numero_ligne)`).
 - **3NF** : pas de dépendances transitives (ex. ne pas stocker `type` dans `Monster` si `Monster → Espèce → Type`).
+
+---
